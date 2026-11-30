@@ -1,0 +1,6 @@
+{
+  "name": "CarteraMed IPS — Regresión Logística y Riesgo de Cartera",
+  "description": "Plataforma analítica clínica-financiera de regresión logística para evaluar el riesgo de retraso en cartera de Instituciones Prestadoras de Salud (IPS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
